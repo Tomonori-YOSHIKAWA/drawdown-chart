@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T02:52:15.635Z",
+  "updatedAt": "2026-12-02T17:16:38.318Z",
   "assets": [
     {
       "id": "ACWI",
@@ -8,9 +8,9 @@
       "category": "index",
       "currency": "USD",
       "hasDividendAdjustment": true,
-      "firstDate": "2016-11-28",
-      "lastDate": "2026-11-27",
-      "points": 2514
+      "firstDate": "2016-12-02",
+      "lastDate": "2026-12-02",
+      "points": 2513
     },
     {
       "id": "GSPC",
@@ -19,9 +19,9 @@
       "category": "index",
       "currency": "USD",
       "hasDividendAdjustment": false,
-      "firstDate": "2016-11-28",
-      "lastDate": "2026-11-27",
-      "points": 2514
+      "firstDate": "2016-12-02",
+      "lastDate": "2026-12-02",
+      "points": 2513
     },
     {
       "id": "NDX",
@@ -30,9 +30,9 @@
       "category": "index",
       "currency": "USD",
       "hasDividendAdjustment": false,
-      "firstDate": "2016-11-28",
-      "lastDate": "2026-11-27",
-      "points": 2514
+      "firstDate": "2016-12-02",
+      "lastDate": "2026-12-02",
+      "points": 2513
     },
     {
       "id": "DJI",
@@ -41,9 +41,9 @@
       "category": "index",
       "currency": "USD",
       "hasDividendAdjustment": false,
-      "firstDate": "2016-11-28",
-      "lastDate": "2026-11-27",
-      "points": 2514
+      "firstDate": "2016-12-02",
+      "lastDate": "2026-12-02",
+      "points": 2513
     },
     {
       "id": "N225",
@@ -52,9 +52,9 @@
       "category": "index",
       "currency": "JPY",
       "hasDividendAdjustment": false,
-      "firstDate": "2016-11-28",
-      "lastDate": "2026-11-27",
-      "points": 2442
+      "firstDate": "2016-12-02",
+      "lastDate": "2026-12-01",
+      "points": 2440
     },
     {
       "id": "1306T",
@@ -63,9 +63,9 @@
       "category": "index",
       "currency": "JPY",
       "hasDividendAdjustment": true,
-      "firstDate": "2016-11-28",
-      "lastDate": "2026-11-27",
-      "points": 2460
+      "firstDate": "2016-12-02",
+      "lastDate": "2026-12-01",
+      "points": 2458
     },
     {
       "id": "SCHD",
@@ -74,9 +74,9 @@
       "category": "dividend-etf",
       "currency": "USD",
       "hasDividendAdjustment": true,
-      "firstDate": "2016-11-28",
-      "lastDate": "2026-11-27",
-      "points": 2514
+      "firstDate": "2016-12-02",
+      "lastDate": "2026-12-02",
+      "points": 2513
     },
     {
       "id": "VYM",
@@ -85,9 +85,9 @@
       "category": "dividend-etf",
       "currency": "USD",
       "hasDividendAdjustment": true,
-      "firstDate": "2016-11-28",
-      "lastDate": "2026-11-27",
-      "points": 2514
+      "firstDate": "2016-12-02",
+      "lastDate": "2026-12-02",
+      "points": 2513
     },
     {
       "id": "VIG",
@@ -96,9 +96,9 @@
       "category": "dividend-etf",
       "currency": "USD",
       "hasDividendAdjustment": true,
-      "firstDate": "2016-11-28",
-      "lastDate": "2026-11-27",
-      "points": 2514
+      "firstDate": "2016-12-02",
+      "lastDate": "2026-12-02",
+      "points": 2513
     },
     {
       "id": "AGG",
@@ -107,9 +107,9 @@
       "category": "bond",
       "currency": "USD",
       "hasDividendAdjustment": true,
-      "firstDate": "2016-11-28",
-      "lastDate": "2026-11-27",
-      "points": 2514
+      "firstDate": "2016-12-02",
+      "lastDate": "2026-12-02",
+      "points": 2513
     },
     {
       "id": "TLT",
@@ -118,9 +118,9 @@
       "category": "bond",
       "currency": "USD",
       "hasDividendAdjustment": true,
-      "firstDate": "2016-11-28",
-      "lastDate": "2026-11-27",
-      "points": 2514
+      "firstDate": "2016-12-02",
+      "lastDate": "2026-12-02",
+      "points": 2513
     },
     {
       "id": "2511T",
@@ -130,8 +130,8 @@
       "currency": "JPY",
       "hasDividendAdjustment": true,
       "firstDate": "2017-12-06",
-      "lastDate": "2026-11-27",
-      "points": 2203
+      "lastDate": "2026-12-01",
+      "points": 2205
     },
     {
       "id": "GLD",
@@ -140,9 +140,9 @@
       "category": "commodity",
       "currency": "USD",
       "hasDividendAdjustment": false,
-      "firstDate": "2016-11-28",
-      "lastDate": "2026-11-27",
-      "points": 2514
+      "firstDate": "2016-12-02",
+      "lastDate": "2026-12-02",
+      "points": 2513
     }
   ]
 }
