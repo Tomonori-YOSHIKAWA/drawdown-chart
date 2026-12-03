@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:16:38.318Z",
+  "updatedAt": "2026-12-03T21:22:13.146Z",
   "assets": [
     {
       "id": "ACWI",
@@ -8,8 +8,8 @@
       "category": "index",
       "currency": "USD",
       "hasDividendAdjustment": true,
-      "firstDate": "2016-12-02",
-      "lastDate": "2026-12-02",
+      "firstDate": "2016-12-05",
+      "lastDate": "2026-12-03",
       "points": 2513
     },
     {
@@ -19,8 +19,8 @@
       "category": "index",
       "currency": "USD",
       "hasDividendAdjustment": false,
-      "firstDate": "2016-12-02",
-      "lastDate": "2026-12-02",
+      "firstDate": "2016-12-05",
+      "lastDate": "2026-12-03",
       "points": 2513
     },
     {
@@ -30,8 +30,8 @@
       "category": "index",
       "currency": "USD",
       "hasDividendAdjustment": false,
-      "firstDate": "2016-12-02",
-      "lastDate": "2026-12-02",
+      "firstDate": "2016-12-05",
+      "lastDate": "2026-12-03",
       "points": 2513
     },
     {
@@ -41,8 +41,8 @@
       "category": "index",
       "currency": "USD",
       "hasDividendAdjustment": false,
-      "firstDate": "2016-12-02",
-      "lastDate": "2026-12-02",
+      "firstDate": "2016-12-05",
+      "lastDate": "2026-12-03",
       "points": 2513
     },
     {
@@ -52,8 +52,8 @@
       "category": "index",
       "currency": "JPY",
       "hasDividendAdjustment": false,
-      "firstDate": "2016-12-02",
-      "lastDate": "2026-12-01",
+      "firstDate": "2016-12-05",
+      "lastDate": "2026-12-02",
       "points": 2440
     },
     {
@@ -63,8 +63,8 @@
       "category": "index",
       "currency": "JPY",
       "hasDividendAdjustment": true,
-      "firstDate": "2016-12-02",
-      "lastDate": "2026-12-01",
+      "firstDate": "2016-12-05",
+      "lastDate": "2026-12-02",
       "points": 2458
     },
     {
@@ -74,8 +74,8 @@
       "category": "dividend-etf",
       "currency": "USD",
       "hasDividendAdjustment": true,
-      "firstDate": "2016-12-02",
-      "lastDate": "2026-12-02",
+      "firstDate": "2016-12-05",
+      "lastDate": "2026-12-03",
       "points": 2513
     },
     {
@@ -85,8 +85,8 @@
       "category": "dividend-etf",
       "currency": "USD",
       "hasDividendAdjustment": true,
-      "firstDate": "2016-12-02",
-      "lastDate": "2026-12-02",
+      "firstDate": "2016-12-05",
+      "lastDate": "2026-12-03",
       "points": 2513
     },
     {
@@ -96,8 +96,8 @@
       "category": "dividend-etf",
       "currency": "USD",
       "hasDividendAdjustment": true,
-      "firstDate": "2016-12-02",
-      "lastDate": "2026-12-02",
+      "firstDate": "2016-12-05",
+      "lastDate": "2026-12-03",
       "points": 2513
     },
     {
@@ -107,8 +107,8 @@
       "category": "bond",
       "currency": "USD",
       "hasDividendAdjustment": true,
-      "firstDate": "2016-12-02",
-      "lastDate": "2026-12-02",
+      "firstDate": "2016-12-05",
+      "lastDate": "2026-12-03",
       "points": 2513
     },
     {
@@ -118,8 +118,8 @@
       "category": "bond",
       "currency": "USD",
       "hasDividendAdjustment": true,
-      "firstDate": "2016-12-02",
-      "lastDate": "2026-12-02",
+      "firstDate": "2016-12-05",
+      "lastDate": "2026-12-03",
       "points": 2513
     },
     {
@@ -130,8 +130,8 @@
       "currency": "JPY",
       "hasDividendAdjustment": true,
       "firstDate": "2017-12-06",
-      "lastDate": "2026-12-01",
-      "points": 2205
+      "lastDate": "2026-12-02",
+      "points": 2206
     },
     {
       "id": "GLD",
@@ -140,8 +140,8 @@
       "category": "commodity",
       "currency": "USD",
       "hasDividendAdjustment": false,
-      "firstDate": "2016-12-02",
-      "lastDate": "2026-12-02",
+      "firstDate": "2016-12-05",
+      "lastDate": "2026-12-03",
       "points": 2513
     }
   ]
