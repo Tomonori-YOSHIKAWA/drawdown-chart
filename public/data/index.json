@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:22:13.146Z",
+  "updatedAt": "2026-12-04T10:57:26.375Z",
   "assets": [
     {
       "id": "ACWI",
@@ -53,8 +53,8 @@
       "currency": "JPY",
       "hasDividendAdjustment": false,
       "firstDate": "2016-12-05",
-      "lastDate": "2026-12-02",
-      "points": 2440
+      "lastDate": "2026-12-04",
+      "points": 2442
     },
     {
       "id": "1306T",
@@ -64,8 +64,8 @@
       "currency": "JPY",
       "hasDividendAdjustment": true,
       "firstDate": "2016-12-05",
-      "lastDate": "2026-12-02",
-      "points": 2458
+      "lastDate": "2026-12-04",
+      "points": 2460
     },
     {
       "id": "SCHD",
@@ -130,8 +130,8 @@
       "currency": "JPY",
       "hasDividendAdjustment": true,
       "firstDate": "2017-12-06",
-      "lastDate": "2026-12-02",
-      "points": 2206
+      "lastDate": "2026-12-04",
+      "points": 2208
     },
     {
       "id": "GLD",
