@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:12:34.622Z",
+  "updatedAt": "2026-12-26T02:04:06.895Z",
   "assets": [
     {
       "id": "ACWI",
@@ -9,8 +9,8 @@
       "currency": "USD",
       "hasDividendAdjustment": true,
       "firstDate": "2016-12-27",
-      "lastDate": "2026-12-23",
-      "points": 2512
+      "lastDate": "2026-12-24",
+      "points": 2513
     },
     {
       "id": "GSPC",
@@ -53,7 +53,7 @@
       "currency": "JPY",
       "hasDividendAdjustment": false,
       "firstDate": "2016-12-26",
-      "lastDate": "2026-12-25",
+      "lastDate": "2026-12-24",
       "points": 2442
     },
     {
@@ -75,8 +75,8 @@
       "currency": "USD",
       "hasDividendAdjustment": true,
       "firstDate": "2016-12-27",
-      "lastDate": "2026-12-23",
-      "points": 2512
+      "lastDate": "2026-12-24",
+      "points": 2513
     },
     {
       "id": "VYM",
@@ -86,8 +86,8 @@
       "currency": "USD",
       "hasDividendAdjustment": true,
       "firstDate": "2016-12-27",
-      "lastDate": "2026-12-23",
-      "points": 2512
+      "lastDate": "2026-12-24",
+      "points": 2513
     },
     {
       "id": "VIG",
@@ -97,8 +97,8 @@
       "currency": "USD",
       "hasDividendAdjustment": true,
       "firstDate": "2016-12-27",
-      "lastDate": "2026-12-23",
-      "points": 2512
+      "lastDate": "2026-12-24",
+      "points": 2513
     },
     {
       "id": "AGG",
@@ -108,8 +108,8 @@
       "currency": "USD",
       "hasDividendAdjustment": true,
       "firstDate": "2016-12-27",
-      "lastDate": "2026-12-23",
-      "points": 2512
+      "lastDate": "2026-12-24",
+      "points": 2513
     },
     {
       "id": "TLT",
@@ -119,8 +119,8 @@
       "currency": "USD",
       "hasDividendAdjustment": true,
       "firstDate": "2016-12-27",
-      "lastDate": "2026-12-23",
-      "points": 2512
+      "lastDate": "2026-12-24",
+      "points": 2513
     },
     {
       "id": "2511T",
@@ -141,8 +141,8 @@
       "currency": "USD",
       "hasDividendAdjustment": false,
       "firstDate": "2016-12-27",
-      "lastDate": "2026-12-23",
-      "points": 2512
+      "lastDate": "2026-12-24",
+      "points": 2513
     }
   ]
 }
