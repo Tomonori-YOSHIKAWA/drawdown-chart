@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:04:06.895Z",
+  "updatedAt": "2026-12-27T01:14:23.192Z",
   "assets": [
     {
       "id": "ACWI",
@@ -53,8 +53,8 @@
       "currency": "JPY",
       "hasDividendAdjustment": false,
       "firstDate": "2016-12-26",
-      "lastDate": "2026-12-24",
-      "points": 2442
+      "lastDate": "2026-12-25",
+      "points": 2443
     },
     {
       "id": "1306T",
