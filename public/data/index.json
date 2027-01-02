@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T02:30:06.402Z",
+  "updatedAt": "2027-01-02T02:27:52.898Z",
   "assets": [
     {
       "id": "ACWI",
@@ -9,8 +9,8 @@
       "currency": "USD",
       "hasDividendAdjustment": true,
       "firstDate": "2017-01-03",
-      "lastDate": "2026-12-30",
-      "points": 2512
+      "lastDate": "2026-12-31",
+      "points": 2513
     },
     {
       "id": "GSPC",
@@ -75,8 +75,8 @@
       "currency": "USD",
       "hasDividendAdjustment": true,
       "firstDate": "2017-01-03",
-      "lastDate": "2026-12-30",
-      "points": 2512
+      "lastDate": "2026-12-31",
+      "points": 2513
     },
     {
       "id": "VYM",
@@ -86,8 +86,8 @@
       "currency": "USD",
       "hasDividendAdjustment": true,
       "firstDate": "2017-01-03",
-      "lastDate": "2026-12-30",
-      "points": 2512
+      "lastDate": "2026-12-31",
+      "points": 2513
     },
     {
       "id": "VIG",
@@ -97,8 +97,8 @@
       "currency": "USD",
       "hasDividendAdjustment": true,
       "firstDate": "2017-01-03",
-      "lastDate": "2026-12-30",
-      "points": 2512
+      "lastDate": "2026-12-31",
+      "points": 2513
     },
     {
       "id": "AGG",
@@ -108,8 +108,8 @@
       "currency": "USD",
       "hasDividendAdjustment": true,
       "firstDate": "2017-01-03",
-      "lastDate": "2026-12-30",
-      "points": 2512
+      "lastDate": "2026-12-31",
+      "points": 2513
     },
     {
       "id": "TLT",
@@ -119,8 +119,8 @@
       "currency": "USD",
       "hasDividendAdjustment": true,
       "firstDate": "2017-01-03",
-      "lastDate": "2026-12-30",
-      "points": 2512
+      "lastDate": "2026-12-31",
+      "points": 2513
     },
     {
       "id": "2511T",
@@ -141,8 +141,8 @@
       "currency": "USD",
       "hasDividendAdjustment": false,
       "firstDate": "2017-01-03",
-      "lastDate": "2026-12-30",
-      "points": 2512
+      "lastDate": "2026-12-31",
+      "points": 2513
     }
   ]
 }
